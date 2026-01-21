@@ -1,0 +1,31 @@
+# Maven
+target/
+*.jar
+*.war
+*.rar
+*.zip
+*.tar.gz
+*.rar
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Test reports
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# Environment
+.env
+.env.local
